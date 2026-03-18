@@ -4,6 +4,9 @@ uptime-analyzer
 # Database
 kuma.db
 *.db
+*.db-shm
+*.db-wal
+*.db?*
 !kuma.db.sample
 
 # Go
