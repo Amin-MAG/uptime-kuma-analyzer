@@ -1,0 +1,30 @@
+# Binary
+uptime-analyzer
+
+# Database
+kuma.db
+*.db
+!kuma.db.sample
+
+# Go
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
