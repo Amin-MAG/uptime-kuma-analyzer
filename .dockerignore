@@ -1,0 +1,8 @@
+kuma.db
+*.db
+!kuma.db.sample
+uptime-analyzer
+.git
+.gitignore
+.claude
+.DS_Store
